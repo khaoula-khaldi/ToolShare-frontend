@@ -1,7 +1,7 @@
-import CreateUser from '../component/user'
+import GetAllUsers from '../component/getAll'
 function UsersPage() {
   return (
-    <CreateUser/>
+    <GetAllUsers/>
   );
 }
 

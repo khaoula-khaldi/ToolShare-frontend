@@ -13,6 +13,7 @@ import ManagerDashboard from "../features/dashboardGestionnaire/pages/DashboardP
 import ClientDashboard from "../features/dashboardUtilisateur/pages/DashboardPage";
 
 import UsersPage from '../features/user/pages/user';
+import CreateUser from '../features/user/pages/create';
 
 const router = createBrowserRouter([
   {
@@ -40,6 +41,10 @@ const router = createBrowserRouter([
           {
             path: "dashboard",
             element: <AdminDashboard />,
+          },
+          {
+            path : "/admin/users/create",
+            element :<CreateUser/>,
           },
           {
             path : "/admin/users",
